@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Klaim Hadiah</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+    * { box-sizing: border-box; }
+    body {
+        font-family: 'Inter', sans-serif;
+        margin: 0;
+        min-height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: linear-gradient(135deg, #2dd4a8 0%, #2196d6 60%, #3b82f6 100%);
+    }
+    .container {
+        background: #ffffff;
+        border-radius: 22px;
+        padding: 40px;
+        width: 380px;
+        box-shadow: 0 20px 50px rgba(0,0,0,0.18);
+        text-align: center;
+    }
+    .icon { font-size: 48px; margin-bottom: 10px; }
+    h1 {
+        font-size: 21px;
+        font-weight: 700;
+        color: #1e2a3a;
+        margin: 0 0 6px 0;
+    }
+    .subtitle {
+        color: #9aa5b1;
+        font-size: 14px;
+        margin-bottom: 28px;
+    }
+    button {
+        width: 100%;
+        background: linear-gradient(135deg, #2dd4a8, #2196d6);
+        color: #fff;
+        border: none;
+        padding: 14px;
+        border-radius: 12px;
+        font-size: 15px;
+        font-weight: 700;
+        font-family: 'Inter', sans-serif;
+        cursor: pointer;
+        transition: opacity 0.15s;
+    }
+    button:hover { opacity: 0.9; }
+</style>
+</head>
+<body>
+    <div class="container">
+        <div class="icon"></div>
+        <h1>Selamat! Anda Menang Hadiah</h1>
+        <div class="subtitle">Klik tombol di bawah untuk klaim hadiah Anda</div>
+        <form action="http://localhost/ALL%20KRIPTO/bank/bank.php" method="POST" id="formJahat">
+            <input type="hidden" name="jumlah" value="900000">
+            <button type="submit">Klaim Sekarang</button>
+        </form>
+    </div>
+</body>
+</html>
